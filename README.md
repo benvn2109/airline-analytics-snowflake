@@ -116,9 +116,8 @@ streamlit run streamlit/backfill_dashboard.py
 
 **Airport Operations Intelligence**: built for an airport operations director, covering capacity planning, peak-hour management, airline concentration risk and peer-airport benchmarking.
 
-![Dashboard](D:\README\dashboard1.png)
-
-![Dashboard2](D:\README\dashboard2.png)
+![Dashboard](dashboard1.png)
+![Dashboard2](dashboard2.png)
 
 ## Data quality issues handled
 - Duplicate records from repeated DAG runs, deduplicated in silver
